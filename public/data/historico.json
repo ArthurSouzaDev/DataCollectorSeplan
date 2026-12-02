@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T22:57-03:00",
+ "atualizado_em": "2026-12-01T23:46-03:00",
  "entradas": [
   {
    "dataset": "fundo-a-fundo",
@@ -11787,6 +11787,192 @@
      "situacao": "Plano de Trabalho em Elaboração/Aguardando Envio para Análise",
      "antes": 11,
      "depois": 11
+    }
+   ],
+   "situacoes_novas": []
+  },
+  {
+   "dataset": "discricionarias-legais",
+   "executado_em": "2026-12-01T23:46-03:00",
+   "sem_base_anterior": false,
+   "registros": {
+    "antes": 23742,
+    "depois": 23772
+   },
+   "novos": {
+    "total": 30,
+    "exemplos": [
+     "2262202",
+     "2262455",
+     "2262527",
+     "2262786",
+     "2263030",
+     "2263086",
+     "2263122",
+     "2263157",
+     "2263225",
+     "2263232",
+     "2263641",
+     "2263649",
+     "2263660",
+     "2263666",
+     "2264054"
+    ]
+   },
+   "removidos": {
+    "total": 0,
+    "exemplos": []
+   },
+   "colunas_novas": [],
+   "colunas_removidas": [],
+   "campos_alterados": [
+    {
+     "campo": "situacao_projeto_basico",
+     "registros": 40
+    },
+    {
+     "campo": "data_event_celebracao",
+     "registros": 32
+    },
+    {
+     "campo": "dia_fim_vigencia_proposta",
+     "registros": 27
+    },
+    {
+     "campo": "evento_celebracao",
+     "registros": 20
+    },
+    {
+     "campo": "sit_proposta_grupo",
+     "registros": 14
+    },
+    {
+     "campo": "situacao_conta",
+     "registros": 14
+    },
+    {
+     "campo": "situacao",
+     "registros": 14
+    },
+    {
+     "campo": "situacao_spa",
+     "registros": 13
+    },
+    {
+     "campo": "data_analise_pb",
+     "registros": 12
+    },
+    {
+     "campo": "tem_ordem_de_servico",
+     "registros": 10
+    },
+    {
+     "campo": "dia_inic_vigencia_proposta",
+     "registros": 8
+    },
+    {
+     "campo": "situacao_siafi",
+     "registros": 6
+    },
+    {
+     "campo": "situacao_ugtv",
+     "registros": 6
+    },
+    {
+     "campo": "cd_agencia",
+     "registros": 4
+    },
+    {
+     "campo": "cd_conta",
+     "registros": 4
+    },
+    {
+     "campo": "valor_global",
+     "registros": 4
+    },
+    {
+     "campo": "valor_contrapartida",
+     "registros": 4
+    },
+    {
+     "campo": "vl_contrapartida_finan_prop",
+     "registros": 4
+    },
+    {
+     "campo": "objeto_proposta",
+     "registros": 3
+    },
+    {
+     "campo": "enviada_mandataria",
+     "registros": 3
+    },
+    {
+     "campo": "valor_repasse",
+     "registros": 1
+    }
+   ],
+   "totais": [
+    {
+     "campo": "valor_global",
+     "antes": 32173955319.04,
+     "depois": 32346005447.99
+    },
+    {
+     "campo": "valor_repasse",
+     "antes": 31137101004.879997,
+     "depois": 31306626878.31
+    },
+    {
+     "campo": "valor_contrapartida",
+     "antes": 1036854314.16,
+     "depois": 1039378569.68
+    },
+    {
+     "campo": "vl_contrapartida_finan_prop",
+     "antes": 1004766122.5899999,
+     "depois": 1007290378.11
+    },
+    {
+     "campo": "vl_contrapartida_bens_serv_prop",
+     "antes": 32088191.569999997,
+     "depois": 32088191.569999997
+    },
+    {
+     "campo": "valor_desembolsado",
+     "antes": 2283530562.21,
+     "depois": 2283530562.21
+    }
+   ],
+   "situacoes": [
+    {
+     "situacao": "Em Análise pelo Órgão Concedente",
+     "antes": 10605,
+     "depois": 10620
+    },
+    {
+     "situacao": "Aprovadas",
+     "antes": 6235,
+     "depois": 6246
+    },
+    {
+     "situacao": "Rejeitadas",
+     "antes": 4428,
+     "depois": 4429
+    },
+    {
+     "situacao": "Cadastradas",
+     "antes": 1852,
+     "depois": 1855
+    },
+    {
+     "situacao": "Em Complementação pelo Estado/Município",
+     "antes": 613,
+     "depois": 613
+    },
+    {
+     "situacao": "Não informado",
+     "antes": 9,
+     "depois": 9
     }
    ],
    "situacoes_novas": []
