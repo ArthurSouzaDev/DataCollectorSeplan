@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-01T23:46-03:00",
+ "atualizado_em": "2026-12-02T00:55-03:00",
  "entradas": [
   {
    "dataset": "fundo-a-fundo",
@@ -11975,6 +11975,73 @@
      "depois": 9
     }
    ],
+   "situacoes_novas": []
+  },
+  {
+   "dataset": "transf-especiais-completo",
+   "executado_em": "2026-12-02T00:55-03:00",
+   "sem_base_anterior": false,
+   "registros": {
+    "antes": 1959,
+    "depois": 1959
+   },
+   "novos": {
+    "total": 0,
+    "exemplos": []
+   },
+   "removidos": {
+    "total": 0,
+    "exemplos": []
+   },
+   "colunas_novas": [],
+   "colunas_removidas": [],
+   "campos_alterados": [
+    {
+     "campo": "situacao_plano_acao",
+     "registros": 11
+    },
+    {
+     "campo": "data_aceite_plano_acao",
+     "registros": 6
+    },
+    {
+     "campo": "codigo_situacao_dado_bancario_plano_acao",
+     "registros": 6
+    },
+    {
+     "campo": "descricao_situacao_dado_bancario_plano_acao",
+     "registros": 6
+    },
+    {
+     "campo": "numero_conta_plano_acao",
+     "registros": 6
+    },
+    {
+     "campo": "dv_conta_plano_acao",
+     "registros": 6
+    },
+    {
+     "campo": "id_agencia_conta",
+     "registros": 6
+    },
+    {
+     "campo": "motivo_impedimento_plano_acao",
+     "registros": 5
+    }
+   ],
+   "totais": [
+    {
+     "campo": "valor_custeio_plano_acao",
+     "antes": 140273414.82999998,
+     "depois": 140273414.83
+    },
+    {
+     "campo": "valor_investimento_plano_acao",
+     "antes": 888047643.69,
+     "depois": 888047643.69
+    }
+   ],
+   "situacoes": [],
    "situacoes_novas": []
   }
  ]
