@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T05:02-03:00",
+ "atualizado_em": "2026-12-07T16:48-03:00",
  "entradas": [
   {
    "dataset": "fundo-a-fundo",
@@ -13888,6 +13888,100 @@
      "situacao": "Impedido por Rejeição do Plano de Trabalho",
      "antes": 18,
      "depois": 18
+    }
+   ],
+   "situacoes_novas": []
+  },
+  {
+   "dataset": "discricionarias-legais",
+   "executado_em": "2026-12-07T16:48-03:00",
+   "sem_base_anterior": false,
+   "registros": {
+    "antes": 23799,
+    "depois": 23799
+   },
+   "novos": {
+    "total": 0,
+    "exemplos": []
+   },
+   "removidos": {
+    "total": 0,
+    "exemplos": []
+   },
+   "colunas_novas": [],
+   "colunas_removidas": [],
+   "campos_alterados": [
+    {
+     "campo": "sit_proposta_grupo",
+     "registros": 2
+    },
+    {
+     "campo": "situacao",
+     "registros": 2
+    }
+   ],
+   "totais": [
+    {
+     "campo": "valor_global",
+     "antes": 32455916199.08,
+     "depois": 32455916199.08
+    },
+    {
+     "campo": "valor_repasse",
+     "antes": 31416222210.03,
+     "depois": 31416222210.03
+    },
+    {
+     "campo": "valor_contrapartida",
+     "antes": 1039693989.05,
+     "depois": 1039693989.05
+    },
+    {
+     "campo": "vl_contrapartida_finan_prop",
+     "antes": 1007510072.53,
+     "depois": 1007510072.53
+    },
+    {
+     "campo": "vl_contrapartida_bens_serv_prop",
+     "antes": 32183916.519999996,
+     "depois": 32183916.519999996
+    },
+    {
+     "campo": "valor_desembolsado",
+     "antes": 2304422085.59,
+     "depois": 2304422085.59
+    }
+   ],
+   "situacoes": [
+    {
+     "situacao": "Em Análise pelo Órgão Concedente",
+     "antes": 10623,
+     "depois": 10625
+    },
+    {
+     "situacao": "Aprovadas",
+     "antes": 6245,
+     "depois": 6245
+    },
+    {
+     "situacao": "Rejeitadas",
+     "antes": 4450,
+     "depois": 4450
+    },
+    {
+     "situacao": "Cadastradas",
+     "antes": 1858,
+     "depois": 1856
+    },
+    {
+     "situacao": "Em Complementação pelo Estado/Município",
+     "antes": 614,
+     "depois": 614
+    },
+    {
+     "situacao": "Não informado",
+     "antes": 9,
+     "depois": 9
     }
    ],
    "situacoes_novas": []
