@@ -1,9 +1,9 @@
 {
-  "gerado_em": "2026-12-07T17:37:48.691991-03:00",
+  "gerado_em": "2026-12-10T20:42:18.106026-03:00",
   "base_url": "https://api-publica.transferegov.gestao.gov.br/especiais",
   "uf": "TO",
   "limite_beneficiarios": null,
-  "segundos_total": 2149.1,
+  "segundos_total": 1411.2,
   "datasets": {
     "data_atualizacao": {
       "descricao": "Data da última atualização da base",
@@ -12,7 +12,7 @@
       "arquivo": "data_atualizacao.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 0.6
+      "segundos": 0.4
     },
     "programas": {
       "descricao": "Programas especiais",
@@ -21,7 +21,7 @@
       "arquivo": "programas.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 0.6
+      "segundos": 0.4
     },
     "beneficiarios": {
       "descricao": "Beneficiários (entes) do Tocantins",
@@ -30,7 +30,7 @@
       "arquivo": "beneficiarios.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 0.7
+      "segundos": 0.5
     },
     "planos_acao": {
       "descricao": "Planos de ação, por beneficiário",
@@ -39,7 +39,7 @@
       "arquivo": "planos_acao.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 13.3
+      "segundos": 9.6
     },
     "planos_acao_historico": {
       "descricao": "Histórico de situação dos planos de ação",
@@ -48,7 +48,7 @@
       "arquivo": "planos_acao_historico.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 103.8
+      "segundos": 65.7
     },
     "executores": {
       "descricao": "Executores dos planos de ação",
@@ -57,7 +57,7 @@
       "arquivo": "executores.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 98.3
+      "segundos": 63.9
     },
     "meta": {
       "descricao": "Metas dos executores",
@@ -66,7 +66,7 @@
       "arquivo": "meta.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 89.9
+      "segundos": 55.3
     },
     "finalidade": {
       "descricao": "Áreas de política pública (finalidade) dos executores",
@@ -75,7 +75,7 @@
       "arquivo": "finalidade.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 88.9
+      "segundos": 54.4
     },
     "devolucao": {
       "descricao": "Devoluções de recursos",
@@ -84,7 +84,7 @@
       "arquivo": "devolucao.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 91.2
+      "segundos": 59.3
     },
     "planos_trabalho": {
       "descricao": "Planos de trabalho",
@@ -93,16 +93,16 @@
       "arquivo": "planos_trabalho.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 91.4
+      "segundos": 56.2
     },
     "planos_trabalho_historico": {
       "descricao": "Histórico de situação dos planos de trabalho",
-      "registros": 13201,
+      "registros": 13204,
       "colunas": 5,
       "arquivo": "planos_trabalho_historico.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 93.1
+      "segundos": 55.0
     },
     "planos_trabalho_analises": {
       "descricao": "Análises dos planos de trabalho",
@@ -111,7 +111,7 @@
       "arquivo": "planos_trabalho_analises.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 91.1
+      "segundos": 56.3
     },
     "planos_trabalho_analise_historico": {
       "descricao": "Histórico das análises dos planos de trabalho (base nacional)",
@@ -120,7 +120,7 @@
       "arquivo": "planos_trabalho_analise_historico.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 512.1
+      "segundos": 389.4
     },
     "orgaos_analises_pendentes": {
       "descricao": "Órgãos com análises pendentes nos planos de trabalho",
@@ -129,7 +129,7 @@
       "arquivo": "orgaos_analises_pendentes.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 96.7
+      "segundos": 63.3
     },
     "relatorios_gestao": {
       "descricao": "Relatórios de gestão",
@@ -138,16 +138,16 @@
       "arquivo": "relatorios_gestao.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 87.2
+      "segundos": 56.4
     },
     "relatorios_gestao_novos": {
       "descricao": "Relatórios de gestão (novo modelo)",
-      "registros": 540,
+      "registros": 541,
       "colunas": 9,
       "arquivo": "relatorios_gestao_novos.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 91.1
+      "segundos": 55.6
     },
     "relatorios_gestao_analise": {
       "descricao": "Análises dos relatórios de gestão",
@@ -156,16 +156,16 @@
       "arquivo": "relatorios_gestao_analise.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 25.8
+      "segundos": 15.0
     },
     "relatorios_gestao_documento_liquidacao": {
       "descricao": "Documentos de liquidação dos relatórios de gestão",
-      "registros": 1794,
+      "registros": 1796,
       "colunas": 9,
       "arquivo": "relatorios_gestao_documento_liquidacao.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 26.9
+      "segundos": 16.8
     },
     "empenhos": {
       "descricao": "Empenhos",
@@ -174,52 +174,52 @@
       "arquivo": "empenhos.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 94.3
+      "segundos": 55.9
     },
     "documentos_habeis": {
       "descricao": "Documentos hábeis (DH)",
-      "registros": 1911,
+      "registros": 1944,
       "colunas": 25,
       "arquivo": "documentos_habeis.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 95.1
+      "segundos": 56.9
     },
     "ordens_pagamento": {
       "descricao": "Ordens de pagamento e ordens bancárias",
-      "registros": 1911,
+      "registros": 1944,
       "colunas": 13,
       "arquivo": "ordens_pagamento.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 87.2
+      "segundos": 57.3
     },
     "gestao_financeira_lancamentos": {
       "descricao": "Lançamentos da gestão financeira (conta específica)",
-      "registros": 26437,
+      "registros": 29903,
       "colunas": 34,
       "arquivo": "gestao_financeira_lancamentos.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 108.7
+      "segundos": 68.6
     },
     "gestao_financeira_subtransacoes": {
       "descricao": "Subtransações dos lançamentos financeiros (base nacional)",
-      "registros": 14896,
+      "registros": 14963,
       "colunas": 14,
       "arquivo": "gestao_financeira_subtransacoes.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 85.2
+      "segundos": 52.2
     },
     "saldo_conta": {
       "descricao": "Saldos das contas da gestão financeira",
-      "registros": 1048,
+      "registros": 1258,
       "colunas": 5,
       "arquivo": "saldo_conta.csv",
       "erros": 0,
       "exemplos_erro": [],
-      "segundos": 76.0
+      "segundos": 46.8
     }
   }
 }
